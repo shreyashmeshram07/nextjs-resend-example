@@ -17,7 +17,7 @@ Tested December 2026 with Next.js 16.5.3, resend 6.48.0, react-email 6.11.21 and
 ## Quick start
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/nextjs-resend-example.git
+git clone git clone https://github.com/shreyashmeshram07/nextjs-resend-example.git
 cd nextjs-resend-example
 npm install
 cp .env.example .env.local   # then fill in your keys
